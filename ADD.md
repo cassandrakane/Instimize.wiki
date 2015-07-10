@@ -25,7 +25,7 @@ Technical:
           Login (WebView)
           Main Menu 
           User Class (User has ID, AccessToken, Posts, Followers, Followings)
-          Post Class (Post has Likes, Comments)
+          Post Class (Post has Likes, Comments, Filter, Created Time, etc)
           Like Class (stores userID, username, full name (photo?))
 
      Data Models:
