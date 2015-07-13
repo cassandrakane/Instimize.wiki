@@ -37,7 +37,6 @@ MVP Milestones:
           - begin access of basic data and save in variables
                - user's posts (media IDs)
                - information of posts (likers, creation times, filter, etc)
-               - Likers (to find out who is most likely to like your post, ranking)
           - begin basic algorithms of statistics (not including Optimization)
                - total likes/comments
                - average # of likes/comments
@@ -46,6 +45,7 @@ MVP Milestones:
 
      Week 4:
 
+          - Realm
           - finish access of basic data and save in variables
           - begin algorithms with information
           - continue layout
