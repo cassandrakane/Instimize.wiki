@@ -1,6 +1,6 @@
 Objective:
 
-     This app will allow Instagram users to optimize the number of "likes" they receive on a post. Based on a users previous posts, he/she will be shown at what times of the day it is optimal to post, which day of the week, what filters to use, etc in order to receive the largest amount of "likes". 
+     This app will allow Instagram users to optimize the number of "likes" they receive on a post. Based on a users previous posts, he/she will be shown at what times of the day it is optimal to post, which day of the week, which month, etc in order to receive the largest amount of "likes". 
 
 Audience:
 
@@ -8,7 +8,7 @@ Audience:
 
 Experience:
 
-     If user if using app for the first time, they will be asked to login with their Instagram account. Once user has logged in or if user has already logged in, main menu will be displayed displaying the information about their account (best time of day to post depending on # of likes, best day of week, best filters, etc). Users will also be able to access additional information about their posts (2nd/3rd best time of day to post, etc)
+     If user if using app for the first time, they will be asked to login with their Instagram account. Once user has logged in or if user has already logged in, main menu will be displayed displaying the information about their account (best time of day to post depending on # of likes, best day of week, best month, etc). Users will also be able to access additional information about their posts (2nd/3rd best time of day to post, etc)
 
 Technical:
 
@@ -18,15 +18,17 @@ Technical:
 
      Screens:
 
-          Begins with Login (unless user is already logged in). Main Menu with information about Optimization.
+          Begins with Login (unless user is already logged in). Main Menu with three tabs for best time, best day, and best month.
 
      Views/View Controllers/Classes:
 
           Login (WebView)
           Main Menu 
-          User Class (User has ID, AccessToken, Posts, Followers, Followings)
-          Post Class (Post has Likes, Comments, Filter, Created Time, etc)
-          Like Class (stores userID, username, full name (photo?))
+          Time of Day Tab
+          Day of Week Tab
+          Month Tab
+          User Class (User has ID, AccessToken, Posts)
+          Post Class (Post has ID, number of Likes, Created Time, etc)
 
      Data Models:
 
@@ -36,31 +38,25 @@ MVP Milestones:
 
           - begin access of basic data and save in variables
                - user's posts (media IDs)
-               - information of posts (likers, creation times, filter, etc)
-          - begin basic algorithms of statistics (not including Optimization)
-               - total likes/comments
-               - average # of likes/comments
-               - followers not following/followings not followers (allow search)
+               - information of posts (creation times, likes, etc)
           - begin layout
 
      Week 4:
 
-          - Realm
+          - Realm (Login)
           - finish access of basic data and save in variables
-          - begin algorithms with information
+          - begin number crunching
           - continue layout
 
      Week 5:
 
           - finish basic layout
-          - finish algorithms
+          - finish number crunching
           - begin displaying information
 
      Week 6:
 
-          - Realm
-          - clean up Login
-          - error handling
+          - error handling (notify if # of posts is low)
           - work on graphics (color scheme, icons, etc)
 
      Week 7:
