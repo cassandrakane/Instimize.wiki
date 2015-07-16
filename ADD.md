@@ -43,20 +43,21 @@ MVP Milestones:
 
      Week 4:
 
-          - Realm (Login)
+          - Realm (Login/Logout)
           - finish access of basic data and save in variables
-          - begin number crunching
-          - continue layout
+          - finish basic algorithm
+          - continue layout/displaying information
 
      Week 5:
 
-          - finish basic layout
-          - finish number crunching
-          - begin displaying information
+          - make algorithm more advanced
+          - continue layout/displaying information
+          - begin settings page
 
      Week 6:
 
           - error handling (notify if # of posts is low)
+          - finish layout/displaying information
           - work on graphics (color scheme, icons, etc)
 
      Week 7:
