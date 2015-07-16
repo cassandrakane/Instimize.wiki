@@ -29,6 +29,7 @@ Technical:
           Month Tab
           User Class (User has ID, AccessToken, Posts)
           Post Class (Post has ID, number of Likes, Created Time, etc)
+          Time/Day/Month Class (holds label and average # of likes)
 
      Data Models:
 
